@@ -1,0 +1,11 @@
+<!DOCTYPE RCC>
+<RCC>
+    <qresource prefix="/icons">
+        <file>resources/icons/vpnman-16x16.png</file>
+        <file>resources/icons/vpnman-32x32.png</file>
+        <file>resources/icons/vpnman-48x48.png</file>
+        <file>resources/icons/vpnman-64x64.png</file>
+        <file>resources/icons/vpnman-128x128.png</file>
+        <file>resources/icons/vpnman-256x256.png</file>
+    </qresource>
+</RCC>

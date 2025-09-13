@@ -1,0 +1,8 @@
+/root/CascadeProjects/vpnman8/build/CMakeFiles/vpnman.dir
+/root/CascadeProjects/vpnman8/build/CMakeFiles/edit_cache.dir
+/root/CascadeProjects/vpnman8/build/CMakeFiles/rebuild_cache.dir
+/root/CascadeProjects/vpnman8/build/CMakeFiles/list_install_components.dir
+/root/CascadeProjects/vpnman8/build/CMakeFiles/install.dir
+/root/CascadeProjects/vpnman8/build/CMakeFiles/install/local.dir
+/root/CascadeProjects/vpnman8/build/CMakeFiles/install/strip.dir
+/root/CascadeProjects/vpnman8/build/CMakeFiles/vpnman_autogen.dir
