@@ -1,0 +1,1 @@
+This is a debian vpnmanager for the ProtonVPN OpenVPN servers. Compile it or just copy the executable "vpnman" from the build directory to /usr/sbin/" and ectract the "server_configs.tar.gz" file and copy the folder "vpnman" into /usr/lib/. You might have to make the vpn binary executable with "chmod +X"
